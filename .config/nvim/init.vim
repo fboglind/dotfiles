@@ -1,6 +1,7 @@
 " Enable relative line numbers
 set relativenumber
-
+"no swapfile
+set noswapfile
 " Enable syntax highlighting
 syntax on
 
